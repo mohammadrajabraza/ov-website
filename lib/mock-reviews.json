@@ -1,0 +1,52 @@
+{
+  "reviews": {
+    "prod-middle eastern-0": [
+      {
+        "id": "review-1",
+        "productId": "prod-middle eastern-0",
+        "author": "Fatima H.",
+        "rating": 5,
+        "title": "Absolutely stunning fragrance",
+        "content": "This has become my signature scent. The longevity is impressive and it performs beautifully in all seasons. Highly recommend!",
+        "createdAt": "2024-06-20T10:30:00Z",
+        "helpful": 24,
+        "verified": true
+      },
+      {
+        "id": "review-2",
+        "productId": "prod-middle eastern-0",
+        "author": "Ahmed M.",
+        "rating": 4,
+        "title": "Great quality, worth the investment",
+        "content": "Excellent decant quality. The service was quick and packaging was perfect. Will definitely order again.",
+        "createdAt": "2024-06-18T14:15:00Z",
+        "helpful": 18,
+        "verified": true
+      },
+      {
+        "id": "review-3",
+        "productId": "prod-middle eastern-0",
+        "author": "Amira K.",
+        "rating": 5,
+        "title": "Perfect Middle Eastern oud",
+        "content": "The oud is balanced and not too heavy. It's warm, rich, and lasts all day. Perfect value for the price.",
+        "createdAt": "2024-06-15T09:45:00Z",
+        "helpful": 31,
+        "verified": true
+      }
+    ]
+  },
+  "stats": {
+    "prod-middle eastern-0": {
+      "averageRating": 4.7,
+      "totalReviews": 3,
+      "ratingDistribution": {
+        "5": 2,
+        "4": 1,
+        "3": 0,
+        "2": 0,
+        "1": 0
+      }
+    }
+  }
+}

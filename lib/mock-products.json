@@ -1,0 +1,1972 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-06-27T09:03:24.898Z",
+  "products": [
+    {
+      "id": "prod-middle eastern-0",
+      "slug": "afnan-turathi-brown",
+      "category": "Middle Eastern",
+      "brand": "Afnan",
+      "name": "Turathi Brown",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/afnan-turathi-brown/1.jpg",
+        "/images/products/afnan-turathi-brown/2.jpg",
+        "/images/products/afnan-turathi-brown/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 449
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 629
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1179
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2299
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3249
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5399
+        }
+      },
+      "description": "Discover Afnan Turathi Brown. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Oud",
+        "Leather",
+        "Vanilla",
+        "Tobacco"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Casual"
+      ],
+      "gender": "Female",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-1",
+      "slug": "lattafa-khamra-qahwa",
+      "category": "Middle Eastern",
+      "brand": "Lattafa",
+      "name": "Khamra Qahwa",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/lattafa-khamra-qahwa/1.jpg",
+        "/images/products/lattafa-khamra-qahwa/2.jpg",
+        "/images/products/lattafa-khamra-qahwa/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 369
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 479
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 899
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1749
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2599
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4249
+        }
+      },
+      "description": "Discover Lattafa Khamra Qahwa. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Coffee",
+        "Oud",
+        "Spices",
+        "Amber"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Casual"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-2",
+      "slug": "rasasi-hawas-ice",
+      "category": "Middle Eastern",
+      "brand": "Rasasi",
+      "name": "Hawas Ice",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/rasasi-hawas-ice/1.jpg",
+        "/images/products/rasasi-hawas-ice/2.jpg",
+        "/images/products/rasasi-hawas-ice/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 469
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 629
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1159
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2349
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3449
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5449
+        }
+      },
+      "description": "Discover Rasasi Hawas Ice. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-3",
+      "slug": "rasasi-hawas-elixir",
+      "category": "Middle Eastern",
+      "brand": "Rasasi",
+      "name": "Hawas Elixir",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/rasasi-hawas-elixir/1.jpg",
+        "/images/products/rasasi-hawas-elixir/2.jpg",
+        "/images/products/rasasi-hawas-elixir/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 499
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 669
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1249
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2449
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3549
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5899
+        }
+      },
+      "description": "Discover Rasasi Hawas Elixir. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Winter",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-4",
+      "slug": "afnan-9pm-elixir",
+      "category": "Middle Eastern",
+      "brand": "Afnan",
+      "name": "9PM Elixir",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/afnan-9pm-elixir/1.jpg",
+        "/images/products/afnan-9pm-elixir/2.jpg",
+        "/images/products/afnan-9pm-elixir/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 399
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 549
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 999
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1949
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2849
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4749
+        }
+      },
+      "description": "Discover Afnan 9PM Elixir. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Winter",
+      "occasions": [
+        "Formal"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-5",
+      "slug": "afnan-9pm-rebel",
+      "category": "Middle Eastern",
+      "brand": "Afnan",
+      "name": "9PM Rebel",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/afnan-9pm-rebel/1.jpg",
+        "/images/products/afnan-9pm-rebel/2.jpg",
+        "/images/products/afnan-9pm-rebel/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 399
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 529
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 989
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1929
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2799
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4699
+        }
+      },
+      "description": "Discover Afnan 9PM Rebel. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-6",
+      "slug": "ibraheem-alqurashi-sapphire-leather",
+      "category": "Middle Eastern",
+      "brand": "Ibraheem AlQurashi",
+      "name": "Sapphire Leather",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ibraheem-alqurashi-sapphire-leather/1.jpg",
+        "/images/products/ibraheem-alqurashi-sapphire-leather/2.jpg",
+        "/images/products/ibraheem-alqurashi-sapphire-leather/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 399
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 549
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 999
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1949
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2849
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4749
+        }
+      },
+      "description": "Discover Ibraheem AlQurashi Sapphire Leather. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Fall",
+      "occasions": [
+        "Everyday"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-7",
+      "slug": "ibraheem-alqurashi-cullinan-diamond-iris",
+      "category": "Middle Eastern",
+      "brand": "Ibraheem AlQurashi",
+      "name": "Cullinan Diamond Iris",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ibraheem-alqurashi-cullinan-diamond-iris/1.jpg",
+        "/images/products/ibraheem-alqurashi-cullinan-diamond-iris/2.jpg",
+        "/images/products/ibraheem-alqurashi-cullinan-diamond-iris/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 349
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 479
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 889
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1749
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2599
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4199
+        }
+      },
+      "description": "Discover Ibraheem AlQurashi Cullinan Diamond Iris. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-8",
+      "slug": "reef-reef-33-black",
+      "category": "Middle Eastern",
+      "brand": "Reef",
+      "name": "Reef 33 Black",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/reef-reef-33-black/1.jpg",
+        "/images/products/reef-reef-33-black/2.jpg",
+        "/images/products/reef-reef-33-black/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 499
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 669
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1259
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2499
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3599
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5949
+        }
+      },
+      "description": "Discover Reef Reef 33 Black. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Fall",
+      "occasions": [
+        "Date Night"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-9",
+      "slug": "rasasi-hawas-black",
+      "category": "Middle Eastern",
+      "brand": "Rasasi",
+      "name": "Hawas Black",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/rasasi-hawas-black/1.jpg",
+        "/images/products/rasasi-hawas-black/2.jpg",
+        "/images/products/rasasi-hawas-black/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 449
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 589
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1109
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2199
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3159
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5299
+        }
+      },
+      "description": "Discover Rasasi Hawas Black. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Casual"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-10",
+      "slug": "afnan-collectors-edition",
+      "category": "Middle Eastern",
+      "brand": "Afnan",
+      "name": "Collector's Edition",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/afnan-collectors-edition/1.jpg",
+        "/images/products/afnan-collectors-edition/2.jpg",
+        "/images/products/afnan-collectors-edition/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 499
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 669
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1269
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2499
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3649
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 6149
+        }
+      },
+      "description": "Discover Afnan Collector's Edition. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Formal"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-11",
+      "slug": "ahmed-al-maghribi-leather",
+      "category": "Middle Eastern",
+      "brand": "Ahmed Al Maghribi",
+      "name": "Leather",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ahmed-al-maghribi-leather/1.jpg",
+        "/images/products/ahmed-al-maghribi-leather/2.jpg",
+        "/images/products/ahmed-al-maghribi-leather/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 579
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 799
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1519
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 3049
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 4499
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 7399
+        }
+      },
+      "description": "Discover Ahmed Al Maghribi Leather. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Winter",
+      "occasions": [
+        "Everyday"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-12",
+      "slug": "ahmed-al-maghribi-kaaf",
+      "category": "Middle Eastern",
+      "brand": "Ahmed Al Maghribi",
+      "name": "Kaaf",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ahmed-al-maghribi-kaaf/1.jpg",
+        "/images/products/ahmed-al-maghribi-kaaf/2.jpg",
+        "/images/products/ahmed-al-maghribi-kaaf/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 399
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 529
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 989
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1929
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2799
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4699
+        }
+      },
+      "description": "Discover Ahmed Al Maghribi Kaaf. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Spring",
+      "occasions": [
+        "Date Night"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-13",
+      "slug": "khadlaj-island-vanilla-dunes",
+      "category": "Middle Eastern",
+      "brand": "Khadlaj",
+      "name": "Island Vanilla Dunes",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/khadlaj-island-vanilla-dunes/1.jpg",
+        "/images/products/khadlaj-island-vanilla-dunes/2.jpg",
+        "/images/products/khadlaj-island-vanilla-dunes/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 399
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 529
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 989
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1929
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2799
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4699
+        }
+      },
+      "description": "Discover Khadlaj Island Vanilla Dunes. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Summer",
+      "occasions": [
+        "Everyday"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-14",
+      "slug": "ibraheem-alqurashi-black-carbon-diamond",
+      "category": "Middle Eastern",
+      "brand": "Ibraheem AlQurashi",
+      "name": "Black Carbon Diamond",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ibraheem-alqurashi-black-carbon-diamond/1.jpg",
+        "/images/products/ibraheem-alqurashi-black-carbon-diamond/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 449
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 599
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1149
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2299
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3299
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5399
+        }
+      },
+      "description": "Discover Ibraheem AlQurashi Black Carbon Diamond. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Winter",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-15",
+      "slug": "ibraheem-alqurashi-emerald-soul-diamond",
+      "category": "Middle Eastern",
+      "brand": "Ibraheem AlQurashi",
+      "name": "Emerald Soul Diamond",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ibraheem-alqurashi-emerald-soul-diamond/1.jpg",
+        "/images/products/ibraheem-alqurashi-emerald-soul-diamond/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 449
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 599
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1149
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2299
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3299
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5399
+        }
+      },
+      "description": "Discover Ibraheem AlQurashi Emerald Soul Diamond. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Summer",
+      "occasions": [
+        "Everyday"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-16",
+      "slug": "ibraheem-alqurashi-grey-pearl-diamond",
+      "category": "Middle Eastern",
+      "brand": "Ibraheem AlQurashi",
+      "name": "Grey Pearl Diamond",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ibraheem-alqurashi-grey-pearl-diamond/1.jpg",
+        "/images/products/ibraheem-alqurashi-grey-pearl-diamond/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 449
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 599
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1149
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2299
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3299
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5399
+        }
+      },
+      "description": "Discover Ibraheem AlQurashi Grey Pearl Diamond. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Fall",
+      "occasions": [
+        "Date Night"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-17",
+      "slug": "ibraheem-alqurashi-white-regent-diamond",
+      "category": "Middle Eastern",
+      "brand": "Ibraheem AlQurashi",
+      "name": "White Regent Diamond",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ibraheem-alqurashi-white-regent-diamond/1.jpg",
+        "/images/products/ibraheem-alqurashi-white-regent-diamond/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 449
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 599
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1149
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2299
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3299
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5399
+        }
+      },
+      "description": "Discover Ibraheem AlQurashi White Regent Diamond. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Winter",
+      "occasions": [
+        "Formal"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-18",
+      "slug": "ibraheem-alqurashi-purple-heart-diamond",
+      "category": "Middle Eastern",
+      "brand": "Ibraheem AlQurashi",
+      "name": "Purple Heart Diamond",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ibraheem-alqurashi-purple-heart-diamond/1.jpg",
+        "/images/products/ibraheem-alqurashi-purple-heart-diamond/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 449
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 599
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1149
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2299
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3299
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5399
+        }
+      },
+      "description": "Discover Ibraheem AlQurashi Purple Heart Diamond. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Date Night"
+      ],
+      "gender": "Female",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-19",
+      "slug": "ibraheem-alqurashi-nude-coral-diamond",
+      "category": "Middle Eastern",
+      "brand": "Ibraheem AlQurashi",
+      "name": "Nude Coral Diamond",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ibraheem-alqurashi-nude-coral-diamond/1.jpg",
+        "/images/products/ibraheem-alqurashi-nude-coral-diamond/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 449
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 599
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1149
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2299
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3299
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 5399
+        }
+      },
+      "description": "Discover Ibraheem AlQurashi Nude Coral Diamond. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Casual"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-20",
+      "slug": "gissah-imperial-valley",
+      "category": "Middle Eastern",
+      "brand": "Gissah",
+      "name": "Imperial valley",
+      "availability": "coming-soon",
+      "images": [
+        "/images/products/gissah-imperial-valley/1.jpg",
+        "/images/products/gissah-imperial-valley/2.jpg",
+        "/images/products/gissah-imperial-valley/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 699
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 989
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1899
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 3799
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 5649
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 9299
+        }
+      },
+      "description": "Discover Gissah Imperial valley. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Female",
+      "badges": [
+        "Coming Soon"
+      ],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-21",
+      "slug": "khadlaj-island-dreams",
+      "category": "Middle Eastern",
+      "brand": "Khadlaj",
+      "name": "Island Dreams",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/khadlaj-island-dreams/1.jpg",
+        "/images/products/khadlaj-island-dreams/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 399
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 529
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 989
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1929
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2799
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4699
+        }
+      },
+      "description": "Discover Khadlaj Island Dreams. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Spring",
+      "occasions": [
+        "Formal"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-22",
+      "slug": "french-avenue-liquid-brun",
+      "category": "Middle Eastern",
+      "brand": "French Avenue",
+      "name": "Liquid Brun",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/french-avenue-liquid-brun/1.jpg",
+        "/images/products/french-avenue-liquid-brun/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 499
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 669
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1269
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2499
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3649
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 6149
+        }
+      },
+      "description": "Discover French Avenue Liquid Brun. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Casual"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-23",
+      "slug": "arabiyat-prestige-oud-al-layl-midnight-edition",
+      "category": "Middle Eastern",
+      "brand": "Arabiyat Prestige",
+      "name": "Oud Al Layl Midnight Edition",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/arabiyat-prestige-oud-al-layl-midnight-edition/1.jpg",
+        "/images/products/arabiyat-prestige-oud-al-layl-midnight-edition/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 229
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 299
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 499
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 999
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 1449
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 2299
+        }
+      },
+      "description": "Discover Arabiyat Prestige Oud Al Layl Midnight Edition. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Formal"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-24",
+      "slug": "ahmed-al-maghribi-azure-royal",
+      "category": "Middle Eastern",
+      "brand": "Ahmed Al Maghribi",
+      "name": "Azure Royal",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/ahmed-al-maghribi-azure-royal/1.jpg",
+        "/images/products/ahmed-al-maghribi-azure-royal/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 359
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 469
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 870
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 1750
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 2550
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 4150
+        }
+      },
+      "description": "Discover Ahmed Al Maghribi Azure Royal. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Fall",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Female",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-middle eastern-25",
+      "slug": "rasasi-hawas-kobra",
+      "category": "Middle Eastern",
+      "brand": "Rasasi",
+      "name": "Hawas Kobra",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/rasasi-hawas-kobra/1.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 529
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 709
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 1379
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 2729
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 3999
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 6549
+        }
+      },
+      "description": "Discover Rasasi Hawas Kobra. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Date Night"
+      ],
+      "gender": "Female",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-niche-0",
+      "slug": "thomas-kosmala-apres-lamour-04",
+      "category": "Niche",
+      "brand": "Thomas Kosmala",
+      "name": "Apres L'amour (# 04)",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/thomas-kosmala-apres-lamour-04/1.jpg",
+        "/images/products/thomas-kosmala-apres-lamour-04/2.jpg",
+        "/images/products/thomas-kosmala-apres-lamour-04/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 949
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 1399
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 2749
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 5449
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 8199
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 13589
+        }
+      },
+      "description": "Discover Thomas Kosmala Apres L'amour (# 04). A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Fall",
+      "occasions": [
+        "Casual"
+      ],
+      "gender": "Female",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-niche-1",
+      "slug": "thomas-kosmala-a-never-ending-love",
+      "category": "Niche",
+      "brand": "Thomas Kosmala",
+      "name": "A Never Ending Love",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/thomas-kosmala-a-never-ending-love/1.jpg",
+        "/images/products/thomas-kosmala-a-never-ending-love/2.jpg",
+        "/images/products/thomas-kosmala-a-never-ending-love/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 899
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 1349
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 2599
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 5199
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 7749
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 12949
+        }
+      },
+      "description": "Discover Thomas Kosmala A Never Ending Love. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Spring",
+      "occasions": [
+        "Formal"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-niche-2",
+      "slug": "nishane-hacivat",
+      "category": "Niche",
+      "brand": "Nishane",
+      "name": "Hacivat",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/nishane-hacivat/1.jpg",
+        "/images/products/nishane-hacivat/2.jpg",
+        "/images/products/nishane-hacivat/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 1369
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 2239
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 4399
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 8779
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 13149
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 21995
+        }
+      },
+      "description": "Discover Nishane Hacivat. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Fall",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-niche-3",
+      "slug": "mancera-cedrat-boise-intense",
+      "category": "Niche",
+      "brand": "Mancera",
+      "name": "Cedrat Boise Intense",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/mancera-cedrat-boise-intense/1.jpg",
+        "/images/products/mancera-cedrat-boise-intense/2.jpg",
+        "/images/products/mancera-cedrat-boise-intense/3.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 749
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 1199
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 2299
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 4599
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 6799
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 10999
+        }
+      },
+      "description": "Discover Mancera Cedrat Boise Intense. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "All Year",
+      "occasions": [
+        "Everyday"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-niche-4",
+      "slug": "montale-arabians-tonka",
+      "category": "Niche",
+      "brand": "Montale",
+      "name": "Arabians Tonka",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/montale-arabians-tonka/1.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 929
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 1499
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 2929
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 5879
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 8729
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 14449
+        }
+      },
+      "description": "Discover Montale Arabians Tonka. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Winter",
+      "occasions": [
+        "Casual"
+      ],
+      "gender": "Unisex",
+      "badges": [],
+      "type": "decant"
+    },
+    {
+      "id": "prod-designer-0",
+      "slug": "boss-bottled-elixir",
+      "category": "Designer",
+      "brand": "Boss",
+      "name": "Bottled Elixir",
+      "availability": "in-stock",
+      "images": [
+        "/images/products/boss-bottled-elixir/1.jpg",
+        "/images/products/boss-bottled-elixir/2.jpg"
+      ],
+      "sizes": {
+        "3ml": {
+          "volume": "3ml",
+          "sprays": 45,
+          "price": 849
+        },
+        "5ml": {
+          "volume": "5ml",
+          "sprays": 75,
+          "price": 1399
+        },
+        "10ml": {
+          "volume": "10ml",
+          "sprays": 150,
+          "price": 2699
+        },
+        "20ml": {
+          "volume": "20ml",
+          "sprays": 300,
+          "price": 5399
+        },
+        "30ml": {
+          "volume": "30ml",
+          "sprays": 450,
+          "price": 7999
+        },
+        "50ml": {
+          "volume": "50ml",
+          "sprays": 750,
+          "price": 13299
+        }
+      },
+      "description": "Discover Boss Bottled Elixir. A carefully selected decant from our curated collection of premium fragrances.",
+      "notes": [
+        "Fragrant",
+        "Aromatic",
+        "Premium",
+        "Luxurious"
+      ],
+      "longevity": "Moderate",
+      "projection": "Good",
+      "season": "Summer",
+      "occasions": [
+        "Evening"
+      ],
+      "gender": "Male",
+      "badges": [],
+      "type": "decant"
+    }
+  ],
+  "categories": [
+    "Middle Eastern",
+    "Niche",
+    "Designer"
+  ],
+  "brands": [
+    "Afnan",
+    "Lattafa",
+    "Rasasi",
+    "Ibraheem AlQurashi",
+    "Reef",
+    "Ahmed Al Maghribi",
+    "Khadlaj",
+    "Gissah",
+    "French Avenue",
+    "Arabiyat Prestige",
+    "Thomas Kosmala",
+    "Nishane",
+    "Mancera",
+    "Montale",
+    "Boss"
+  ],
+  "stats": {
+    "totalProducts": 32,
+    "totalBrands": 15,
+    "totalCategories": 3
+  }
+}
